@@ -5,3 +5,4 @@
 !.github/workflows/
 !.github/workflows/deploy-pages.yml
 !index.html
+!README.md
