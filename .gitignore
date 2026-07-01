@@ -1,4 +1,7 @@
 *
 !.gitignore
 !.nojekyll
+!.github/
+!.github/workflows/
+!.github/workflows/deploy-pages.yml
 !index.html
