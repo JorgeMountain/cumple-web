@@ -17,9 +17,9 @@ Pagina de cumpleanos interactiva en un solo archivo HTML, con animaciones, music
 
 ```text
 .
-├── index.html
-├── README.md
-└── .github/workflows/deploy-pages.yml
+|-- index.html
+|-- README.md
+`-- .github/workflows/deploy-pages.yml
 ```
 
 ## Notas
